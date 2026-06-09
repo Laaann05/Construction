@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildCraft - Solusi Konstruksi & Kontraktor Profesional</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- 1. NAVBAR -->
+    <nav class="fixed top-0 w-full bg-slate-900/95 backdrop-blur-md z-50 border-b border-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center relative">
+            <a href="#home" class="text-2xl font-black tracking-wider text-amber-500">
+                BUILD<span class="text-white">CRAFT</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wide">
+                <a href="#home" class="text-amber-500 hover:text-amber-400 transition">Home</a>
+                <a href="#about" class="hover:text-amber-500 transition">Tentang Kami</a>
+                <a href="#services" class="hover:text-amber-500 transition">Layanan</a>
+                <a href="#projects" class="hover:text-amber-500 transition">Proyek</a>
+                <a href="#stats" class="hover:text-amber-500 transition">Pencapaian</a>
+                <a href="#contact" class="hover:text-amber-500 transition">Kontak</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-amber-500 focus:outline-none z-50">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex flex-col p-6 space-y-4 font-semibold shadow-xl uppercase tracking-wide text-sm">
+                <a href="#home" class="mobile-link hover:text-amber-500 transition">Home</a>
+                <a href="#about" class="mobile-link hover:text-amber-500 transition">Tentang Kami</a>
+                <a href="#services" class="mobile-link hover:text-amber-500 transition">Layanan</a>
+                <a href="#projects" class="mobile-link hover:text-amber-500 transition">Proyek</a>
+                <a href="#stats" class="mobile-link hover:text-amber-500 transition">Pencapaian</a>
+                <a href="#contact" class="mobile-link hover:text-amber-500 transition">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-slate-950">
+        <!-- Background Image dengan Overlay -->
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=1920')] bg-cover bg-center opacity-40"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
+        
+        <div class="relative z-10 max-w-7xl w-full mx-auto px-6 grid md:grid-cols-2 items-center gap-12">
+            <div class="text-white space-y-6">
+                <span class="bg-amber-500 text-slate-950 text-xs font-bold tracking-widest uppercase px-3 py-1.5 rounded">Kontraktor Berpengalaman</span>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-none">
+                    Membangun Fondasi Masa Depan yang <span class="text-amber-500">Kokoh</span>
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl">
+                    Dari konsep arsitektur visioner hingga eksekusi struktural presisi tinggi. Kami menghadirkan infrastruktur dan bangunan komersial berkualitas terbaik.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#contact" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-8 py-4 rounded shadow-lg transition duration-300 text-center uppercase tracking-wider text-sm">
+                        Mulai Konsultasi Proyek
+                    </a>
+                    <a href="#projects" class="border-2 border-white hover:border-amber-500 hover:text-amber-500 text-white font-bold px-8 py-4 rounded transition duration-300 text-center uppercase tracking-wider text-sm">
+                        Lihat Portofolio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 bg-amber-500/20 -z-10 rounded"></div>
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=800" alt="Construction Site" class="rounded-lg shadow-xl object-cover w-full h-[350px] sm:h-[450px]">
+                <div class="absolute bottom-6 right-6 bg-slate-900 text-white p-6 rounded-lg shadow-2xl border-l-4 border-amber-500 hidden sm:block">
+                    <p class="text-3xl font-black text-amber-500">12+</p>
+                    <p class="text-xs uppercase tracking-wider font-bold text-slate-400">Tahun Pengalaman</p>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <span class="text-amber-600 font-bold tracking-widest text-sm uppercase">Tentang Perusahaan</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Kami Adalah Mitra Terpercaya dalam Industri Konstruksi</h2>
+                <p class="text-slate-600 leading-relaxed">
+                    BuildCraft berkomitmen penuh untuk menghadirkan kualitas bangunan tanpa kompromi. Dengan integrasi teknologi modern, manajemen proyek yang transparan, serta kepatuhan standar K3 yang ketat, kami memastikan setiap proyek selesai tepat waktu dan sesuai budget.
+                </p>
+                <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 bg-amber-500/10 text-amber-600 rounded-full font-bold">✓</div>
+                        <p class="font-bold text-slate-800 text-sm sm:text-base">Garansi Struktur Bangunan</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 bg-amber-500/10 text-amber-600 rounded-full font-bold">✓</div>
+                        <p class="font-bold text-slate-800 text-sm sm:text-base">Arsitek & Insinyur Berlisensi</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 bg-amber-500/10 text-amber-600 rounded-full font-bold">✓</div>
+                        <p class="font-bold text-slate-800 text-sm sm:text-base">Ketepatan Manajemen Waktu</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 bg-amber-500/10 text-amber-600 rounded-full font-bold">✓</div>
+                        <p class="font-bold text-slate-800 text-sm sm:text-base">Bahan Material Standar SNI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICES SECTION -->
+    <section id="services" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-amber-500 font-bold tracking-widest text-sm uppercase">Layanan Spesialis</span>
+                <h2 class="text-3xl font-black tracking-tight mt-2">Solusi Konstruksi Menyeluruh</h2>
+                <p class="text-slate-400 mt-4">Kami menangani berbagai sektor pengerjaan struktural maupun arsitektural dengan keahlian tingkat tinggi.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">01</div>
+                    <h3 class="text-xl font-bold mb-3">Konstruksi Gedung Komersial</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Pembangunan ruko, perkantoran, hotel, dan pusat perbelanjaan dengan ketahanan struktur beton bertulang standar industri.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">02</div>
+                    <h3 class="text-xl font-bold mb-3">Pembangunan Rumah Mewah</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Mewujudkan hunian residensial eksklusif secara kustom, mulai dari perencanaan blueprint hingga *finishing* interior premium.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">03</div>
+                    <h3 class="text-xl font-bold mb-3">Renovasi & Restrukturisasi</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Pekerjaan peremajaan gedung lama, perbaikan struktural krusial, hingga penambahan lantai (*vertical expansion*).</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">04</div>
+                    <h3 class="text-xl font-bold mb-3">Infrastruktur Jalan & Jembatan</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Pengerjaan pengaspalan jalan raya volume besar, pengecoran *rigid*, sistem drainase perkotaan, hingga jembatan baja.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">05</div>
+                    <h3 class="text-xl font-bold mb-3">Manajemen Desain & Bangun</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Metode pengerjaan terintegrasi *Design-and-Build* yang memotong birokrasi, menghemat waktu pengerjaan, dan efisiensi budget.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="bg-slate-800/50 p-8 rounded border border-slate-700/50 hover:border-amber-500 transition group">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-500 rounded flex items-center justify-center mb-6 font-bold text-xl group-hover:bg-amber-500 group-hover:text-slate-950 transition duration-300">06</div>
+                    <h3 class="text-xl font-bold mb-3">Konstruksi Pabrik & Gudang</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Spesialisasi fabrikasi struktur baja bentang lebar untuk kebutuhan pergudangan logistik dan kawasan industri manufaktur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PORTFOLIO SECTION -->
+    <section id="projects" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+            <div>
+                <span class="text-amber-600 font-bold tracking-widest text-sm uppercase">Portofolio Sukses</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight mt-2">Proyek Terbaru Kami</h2>
+            </div>
+            <p class="text-slate-500 max-w-md text-sm sm:text-base">Melihat rekam jejak pembangunan mahakarya arsitektur fisik yang kokoh dan estetis di seluruh penjuru negeri.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Project 1 -->
+            <div class="relative group overflow-hidden rounded shadow-md h-[300px]">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600" alt="Apex Tower" class="object-cover w-full h-full transform group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 p-6 z-20 text-white">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Komersial</span>
+                    <h3 class="text-xl font-black mt-1">Gedung Perkantoran Apex</h3>
+                    <p class="text-slate-300 text-xs mt-1">Jakarta, 2025</p>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="relative group overflow-hidden rounded shadow-md h-[300px]">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=600" alt="Residensial" class="object-cover w-full h-full transform group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 p-6 z-20 text-white">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Residensial</span>
+                    <h3 class="text-xl font-black mt-1">Villa Emerald Resort</h3>
+                    <p class="text-slate-300 text-xs mt-1">Bali, 2024</p>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="relative group overflow-hidden rounded shadow-md h-[300px]">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-80 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&q=80&w=600" alt="Gudang" class="object-cover w-full h-full transform group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 p-6 z-20 text-white">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Industri</span>
+                    <h3 class="text-xl font-black mt-1">Pusat Logistik Nusantara</h3>
+                    <p class="text-slate-300 text-xs mt-1">Surabaya, 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. STATS SECTION (PENCAPAIAN) -->
+    <section id="stats" class="py-16 bg-amber-500 text-slate-950 border-y border-amber-600">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-4xl md:text-5xl font-black">250+</p>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800 mt-2">Proyek Selesai</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-black">98%</p>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800 mt-2">Kepuasan Klien</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-black">45+</p>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800 mt-2">Ahli Bersertifikat</p>
+            </div>
+            <div>
+                <p class="text-4xl md:text-5xl font-black">0</p>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800 mt-2">Kasus Kecelakaan Kerja</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="bg-slate-900 text-white rounded-2xl overflow-hidden shadow-2xl grid md:grid-cols-5">
+            <!-- Informasi Kontak -->
+            <div class="p-8 sm:p-12 md:col-span-2 bg-slate-950 flex flex-col justify-between space-y-8">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-black text-white">Hubungi Tim Kami</h3>
+                    <p class="text-slate-400 text-sm">Diskusikan kebutuhan gambar teknik, kalkulasi RAB, atau rencana tender proyek Anda.</p>
+                </div>
+                
+                <div class="space-y-4 text-sm">
+                    <p class="flex items-center gap-3"><strong class="text-amber-500 font-bold shrink-0">Alamat:</strong> Jl. Konstruksi Utama No. 88, Jakarta Pusat</p>
+                    <p class="flex items-center gap-3"><strong class="text-amber-500 font-bold shrink-0">Telepon:</strong> (021) 555-1234</p>
+                    <p class="flex items-center gap-3"><strong class="text-amber-500 font-bold shrink-0">Email:</strong> info@buildcraft.co.id</p>
+                </div>
+
+                <div class="pt-4 border-t border-slate-800 text-xs text-slate-500">
+                    Jam Operasional Kantor: <br>Senin - Jumat | 08.00 - 17.00 WIB
+                </div>
+            </div>
+
+            <!-- Form Penawaran -->
+            <form class="p-8 sm:p-12 md:col-span-3 space-y-6" onsubmit="event.preventDefault(); alert('Pesan berhasil terkirim! Tim kami akan segera menghubungi Anda.');">
+                <h4 class="text-xl font-bold">Ajukan Formulir Rencana Proyek</h4>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-wider font-bold text-slate-400">Nama Lengkap</label>
+                        <input type="text" required class="w-full bg-slate-800 border border-slate-700 rounded px-4 py-3 text-sm focus:outline-none focus:border-amber-500 text-white">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs uppercase tracking-wider font-bold text-slate-400">Nomor WhatsApp</label>
+                        <input type="tel" required class="w-full bg-slate-800 border border-slate-700 rounded px-4 py-3 text-sm focus:outline-none focus:border-amber-500 text-white">
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-xs uppercase tracking-wider font-bold text-slate-400">Jenis Layanan</label>
+                    <select class="w-full bg-slate-800 border border-slate-700 rounded px-4 py-3 text-sm focus:outline-none focus:border-amber-500 text-white">
+                        <option>Konstruksi Gedung Komersial</option>
+                        <option>Pembangunan Rumah Mewah</option>
+                        <option>Renovasi Bangunan</option>
+                        <option>Infrastruktur Jalan / Baja</option>
+                    </select>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-xs uppercase tracking-wider font-bold text-slate-400">Deskripsi Singkat Proyek</label>
+                    <textarea rows="4" placeholder="Tuliskan detail lokasi, estimasi luas bangunan, atau target pengerjaan..." class="w-full bg-slate-800 border border-slate-700 rounded px-4 py-3 text-sm focus:outline-none focus:border-amber-500 text-white"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-4 rounded uppercase tracking-wider text-sm transition">
+                    Kirim Permintaan Quotation
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-slate-950 text-slate-500 text-sm py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="text-xl font-black text-amber-500 tracking-wider mb-2">BUILD<span class="text-white">CRAFT</span></p>
+                <p class="text-xs text-slate-600">© 2026 BuildCraft Construction. Hak Cipta Dilindungi.</p>
+            </div>
+            <div class="flex gap-6 font-medium text-xs uppercase tracking-wide">
+                <a href="#about" class="hover:text-amber-500 transition">Tentang</a>
+                <a href="#services" class="hover:text-amber-500 transition">Layanan</a>
+                <a href="#projects" class="hover:text-amber-500 transition">Proyek</a>
+                <a href="#contact" class="hover:text-amber-500 transition">Kontak</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERAKSI JAVASCRIPT MOBILE MENU -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            });
+        });
+    </script>
+</body>
+</html>
